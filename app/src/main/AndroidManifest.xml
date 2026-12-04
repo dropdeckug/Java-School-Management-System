@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SchoolManagement">
+
+        <activity
+            android:name=".activities.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".activities.StudentListActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.StudentDetailActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.StudentListActivity" />
+
+        <activity
+            android:name=".activities.StudentFormActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.StudentListActivity" />
+
+        <activity
+            android:name=".activities.TeacherListActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.TeacherDetailActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.TeacherListActivity" />
+
+        <activity
+            android:name=".activities.TeacherFormActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.TeacherListActivity" />
+
+        <activity
+            android:name=".activities.ClassListActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.ClassDetailActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.ClassListActivity" />
+
+        <activity
+            android:name=".activities.ClassFormActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.ClassListActivity" />
+
+        <activity
+            android:name=".activities.ParentListActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.ParentDetailActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.ParentListActivity" />
+
+        <activity
+            android:name=".activities.ParentFormActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.ParentListActivity" />
+
+    </application>
+
+</manifest>

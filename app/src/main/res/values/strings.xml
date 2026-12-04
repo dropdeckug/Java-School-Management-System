@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">School Management</string>
+    <string name="dashboard_title">School Dashboard</string>
+    <string name="dashboard_subtitle">Manage students, teachers, parents, and classes</string>
+    <string name="total_students">Students</string>
+    <string name="total_teachers">Teachers</string>
+    <string name="total_classes">Classes</string>
+    <string name="total_parents">Parents</string>
+    <string name="manage_students">Manage Students</string>
+    <string name="manage_teachers">Manage Teachers</string>
+    <string name="manage_classes">Manage Classes</string>
+    <string name="manage_parents">Manage Parents</string>
+    <string name="students_title">Students</string>
+    <string name="teachers_title">Teachers</string>
+    <string name="classes_title">Classes</string>
+    <string name="parents_title">Parents</string>
+    <string name="add_student">Register Student</string>
+    <string name="edit_student">Edit Student</string>
+    <string name="add_teacher">Register Teacher</string>
+    <string name="edit_teacher">Edit Teacher</string>
+    <string name="add_parent">Register Parent</string>
+    <string name="edit_parent">Edit Parent</string>
+    <string name="add_class">Create Class</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading...</string>
+    <string name="unassigned">Unassigned</string>
+</resources>
