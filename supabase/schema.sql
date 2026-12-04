@@ -1,15 +1,4 @@
--- ============================================================================
--- School Management System - PostgreSQL Schema for Supabase
--- Run this entire script in the Supabase SQL Editor.
--- ============================================================================
 
--- Enable UUID generation (usually enabled by default in Supabase)
-CREATE EXTENSION IF NOT EXISTS pgcrypto;
-
--- ----------------------------------------------------------------------------
--- 1. TEACHERS TABLE
--- One teacher can manage multiple school classes (1-to-Many).
--- ----------------------------------------------------------------------------
 CREATE TABLE IF NOT EXISTS public.teachers (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     first_name VARCHAR(100) NOT NULL,
@@ -69,17 +58,6 @@ CREATE INDEX IF NOT EXISTS idx_students_parent_id ON public.students(parent_id);
 
 -- ----------------------------------------------------------------------------
 -- 5. ROW LEVEL SECURITY (RLS)
---
--- IMPORTANT SECURITY NOTE:
--- Never place the Supabase `service_role` key inside an Android app!
--- The Android app uses ONLY the public `anon` key.
---
--- For a beginner demonstration project without user login, the policies below
--- allow CRUD access to the `anon` role.
---
--- In a real production school app:
--- 1. Enable Supabase Auth (email/password login for school staff).
--- 2. Replace `TO anon` with `TO authenticated` (and optionally check user roles).
 -- ----------------------------------------------------------------------------
 ALTER TABLE public.teachers ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.parents ENABLE ROW LEVEL SECURITY;
