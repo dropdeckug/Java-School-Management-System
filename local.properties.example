@@ -1,5 +1,0 @@
-# Copy this file to local.properties and fill in your local paths and Supabase credentials.
-# Never commit local.properties to Git.
-sdk.dir=C\:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk
-supabase.url=https://YOUR_PROJECT_REF.supabase.co
-supabase.anon.key=YOUR_SUPABASE_ANON_KEY
