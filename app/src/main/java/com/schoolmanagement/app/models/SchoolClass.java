@@ -2,12 +2,6 @@ package com.schoolmanagement.app.models;
 
 import java.io.Serializable;
 
-/**
- * OOP Concept: Encapsulation & Object Modeling
- *
- * Represents a school class (e.g., "Senior One") and links to its
- * responsible teacher through teacherId (foreign key).
- */
 public class SchoolClass implements Serializable {
 
     private String id;

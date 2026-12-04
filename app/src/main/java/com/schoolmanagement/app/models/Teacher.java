@@ -32,10 +32,8 @@ public class Teacher extends Person {
         this.subject = subject;
     }
 
-    /**
-     * OOP Concept: Polymorphism (Method Overriding)
-     * Provides a Teacher-specific implementation of Person.getRoleDescription().
-     */
+  
+     
     @Override
     public String getRoleDescription() {
         return "Teacher • " + (subject != null ? subject : "General");

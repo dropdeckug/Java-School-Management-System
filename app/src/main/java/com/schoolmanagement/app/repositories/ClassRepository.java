@@ -23,7 +23,7 @@ public class ClassRepository {
     }
 
     public void getAllClasses(RepositoryCallback<List<SchoolClass>> callback) {
-        // PostgREST foreign-key join fetches the responsible teacher's name alongside each class
+        
         String query = "school_classes?select=id,class_name,teacher_id,teachers(first_name,last_name)&order=class_name.asc";
         client.get(query, new SupabaseClient.ApiCallback() {
             @Override

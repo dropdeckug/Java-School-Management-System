@@ -1,19 +1,14 @@
 package com.schoolmanagement.app.models;
 
-/**
- * OOP Concept: Inheritance & Encapsulation
- *
- * Student extends Person, inheriting id, firstName, lastName, and getFullName().
- * It adds student-specific properties: admissionNumber, classId, and parentId.
- */
+/
 public class Student extends Person {
 
     private String admissionNumber;
-    private String classId;
+      private String classId;
     private String parentId;
 
     // Optional display helpers populated when joining with school_classes and parents
-    private String className;
+     private String className;
     private String parentName;
     private String parentPhone;
 
@@ -23,7 +18,7 @@ public class Student extends Person {
 
     public Student(String id, String firstName, String lastName, String admissionNumber, String classId, String parentId) {
         super(id, firstName, lastName);
-        this.admissionNumber = admissionNumber;
+         this.admissionNumber =  admissionNumber;
         this.classId = classId;
         this.parentId = parentId;
     }
@@ -39,7 +34,7 @@ public class Student extends Person {
         return admissionNumber;
     }
 
-    public void setAdmissionNumber(String admissionNumber) {
+    public void  setAdmissionNumber(String admissionNumber) {
         this.admissionNumber = admissionNumber;
     }
 
@@ -47,7 +42,7 @@ public class Student extends Person {
         return classId;
     }
 
-    public void setClassId(String classId) {
+           public void setClassId(String classId) {
         this.classId = classId;
     }
 
@@ -59,11 +54,11 @@ public class Student extends Person {
         this.parentId = parentId;
     }
 
-    public String getClassName() {
+         public String getClassName() {
         return className;
     }
 
-    public void setClassName(String className) {
+               public void setClassName(String className) {
         this.className = className;
     }
 
@@ -72,7 +67,7 @@ public class Student extends Person {
     }
 
     public void setParentName(String parentName) {
-        this.parentName = parentName;
+         this.parentName = parentName;
     }
 
     public String getParentPhone() {
